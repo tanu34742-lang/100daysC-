@@ -11,3 +11,7 @@ welcome to my C++ DSA journey
 | 06 | 28 Nov 2026 |  PATTERN 6 |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/STRV_PT6.cpp) |
 | 07 | 28 Nov 2026 |  PATTERN 7 |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/STRV_PT7.cpp) |
 | 08 | 28 Nov 2026 |  PATTERN 8 |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/STRV_PT8.cpp) |
+| 09| 01 Dec 2026 |  COUNT |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/CNT.cpp) |
+| 10 | 01 Dec 2026  |  FACTOR |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/FACTOR.cpp) |
+| 11| 01 Dec2026  |  PALINDROME |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/PALINDROME.cpp) |
+| 12| 01 Dec 2026 |  ARMSTRONG |✅ Done |[CODE](https://github.com/tanu34742-lang/100daysC-/blob/main/ARMSTRONG.cpp) |
