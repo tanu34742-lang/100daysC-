@@ -4,19 +4,19 @@ int main()
 {
     int n;
     cin>>n;
-    int num=0;
+    int revn=0;
     int dup=n;
     while(n!=0){
        int ld=n%10;
-       num=num+(ld *ld *ld) ;
+       revn=revn*10+ld;
        n=n/10;
 
     }
-    cout<<num<<" ";
-    if(dup==num){
-        cout<<"armstrong";}
+    cout<<revn<<" ";
+    if(dup==revn){
+        cout<<"palindrome";}
     else{
-            cout<<"try again";
+            cout<<"not palindrome";
     }
     return 0;
 }
